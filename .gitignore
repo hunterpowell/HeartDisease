@@ -1,0 +1,40 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Trained models / pickled artifacts
+*.joblib
+*.pkl
+*.pickle
+
+# Optuna / experiment tracking
+*.db
+optuna_studies/
+
+# Logs & temp
+*.log
+.cache/
+.tmp/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data
+*.csv
+heart_2020_cleaned.csv
+
+/catboost_info/
+/saved_model/
+/.gradio/
